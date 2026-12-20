@@ -91,8 +91,8 @@ The project uses four tables:
 
 These are the questions that our analysis answers
 
-| # | Business Question 
-|---|---|---|
+| # | Business Question|
+|---|---|
 | 1 | How are sales changing over time? 
 | 2 | Which categories generate the highest sales and profit? 
 | 3 | Which products are the most profitable? 
